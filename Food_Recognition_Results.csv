@@ -1,0 +1,6 @@
+Metric,Value
+Test Accuracy,53.33
+Test Loss,0.9659
+Total Test Images,75.0
+Correct Predictions,40.0
+Incorrect Predictions,35.0
